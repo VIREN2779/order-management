@@ -16,6 +16,10 @@ The root URL (`/`) is internally rewritten to `login/Login.html` by the root
 `_redirects` file, so visitors can open the site at `/` without changing the
 address bar.
 
+If deploying as a **Worker** with Workers Builds instead, this repository
+includes `wrangler.jsonc` for the static assets and Worker settings. Set the
+deploy command to `npx wrangler deploy` (not `npx wrangler deploy --assets .`).
+
 > **Demo only:** the sign-in form currently uses static HTML and navigates to
 > the dashboard without authenticating anyone. Do not collect real passwords
 > or use it as production authentication until a secure backend/auth provider
